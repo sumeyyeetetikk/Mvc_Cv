@@ -1,0 +1,26 @@
+﻿@model Mvc_Cv.Models.Entity.TblSertfikalarım
+@{
+    ViewBag.Title = "YeniSertfika";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+
+
+<br />
+<h4>Yeni Sertfika Ekleme Sayfası</h4>
+<br />
+<form method="post">
+    @Html.Label("Serfika Açıklaması")
+    @Html.TextBoxFor(x => x.Aciklama, new { @class = "form-control" })
+    <br />
+    @Html.Label("Tarih")
+    @Html.TextBoxFor(x => x.Tarih, new { @class = "form-control" })
+    <br />
+    <button class="btn btn-primary">Güncelle</button>
+   
+</form>
+
+
+
+
+
